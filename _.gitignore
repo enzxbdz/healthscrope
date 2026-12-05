@@ -1,0 +1,18 @@
+# Runtime data: accounts, password hashes, admin code hash and health records.
+# Never commit these.
+data/
+*.csv
+admin.hash
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
